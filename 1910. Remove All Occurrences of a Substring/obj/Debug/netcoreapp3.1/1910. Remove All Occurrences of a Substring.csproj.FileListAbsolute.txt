@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\obj\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.csprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\obj\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\obj\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\bin\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.exe
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\bin\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.deps.json
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\bin\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.runtimeconfig.json
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\bin\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\bin\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.dll
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\bin\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.pdb
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\obj\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.dll
+C:\Users\Administrator\Desktop\1910. Remove All Occurrences of a Substring\obj\Debug\netcoreapp3.1\1910. Remove All Occurrences of a Substring.pdb

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v3.1",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v3.1": {
+      "1910. Remove All Occurrences of a Substring/1.0.0": {
+        "runtime": {
+          "1910. Remove All Occurrences of a Substring.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "1910. Remove All Occurrences of a Substring/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
